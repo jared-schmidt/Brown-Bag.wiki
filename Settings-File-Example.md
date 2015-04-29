@@ -1,3 +1,11 @@
+Required: 
+- found_file (Must be true)
+- google_dev_id
+- google_dev_secret
+- emailDomin
+- defaultColor
+- defaultLayout
+
 ```
 {
     "found_file": true,
